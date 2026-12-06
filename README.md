@@ -7,7 +7,7 @@ assistant **Google Gemini** (`gemini-3.5-flash-lite`, Free Tier) isolé côté E
 
 | Service | URL |
 |---|---|
-| Front React (Vercel) | `https://<votre-projet>.vercel.app` |
+| Front React (Vercel) | `https://mern-tp9.vercel.app` |
 | API Express (Render) | `https://mern-tp9-api.onrender.com/api/health` |
 
 ## Démarrage local (2 terminaux)
