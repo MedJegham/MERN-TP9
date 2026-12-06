@@ -1,0 +1,13 @@
+# Dependances & build
+node_modules/
+dist/
+
+# Secrets (cle Gemini, JWT, Mongo)
+.env
+.env.*
+!.env.example
+
+# Divers
+*.log
+.DS_Store
+.vercel
